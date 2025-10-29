@@ -1,0 +1,1 @@
+# tool-for-dbd-nocooldown-gameplay-assistant
